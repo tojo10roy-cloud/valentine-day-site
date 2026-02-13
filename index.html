@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day, Anwesha! 💕</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(to bottom, #ffcccc, #ff9999);
+            color: #d63384;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            text-align: center;
+        }
+        .container {
+            max-width: 90%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            animation: fadeIn 1.5s ease-in;
+        }
+        .hearts {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+        .heart {
+            position: absolute;
+            color: #ff69b4;
+            font-size: 2em;
+            animation: float 6s linear infinite;
+        }
+        .heart:nth-child(1) { left: 20%; animation-delay: 0s; }
+        .heart:nth-child(2) { left: 40%; animation-delay: 1s; }
+        .heart:nth-child(3) { left: 60%; animation-delay: 2s; }
+        .heart:nth-child(4) { left: 80%; animation-delay: 3s; }
+        .heart:nth-child(5) { left: 100%; animation-delay: 4s; }
+        .section {
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            animation: fadeIn 2s ease-in;
+        }
+        .letter {
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+        .letter h2 {
+            color: #e91e63;
+            margin-bottom: 15px;
+        }
+        .quotes {
+            font-size: 1.5em;
+            font-style: italic;
+            margin-top: 20px;
+        }
+        .quote {
+            display: none;
+            animation: popIn 1s ease-in;
+        }
+        .valentine-question {
+            display: none;
+            font-size: 1.5em;
+            margin-top: 20px;
+        }
+        .valentine-question button {
+            background: #ff69b4;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 10px;
+            cursor: pointer;
+            margin: 10px;
+            font-size: 1em;
+            transition: background 0.3s;
+        }
+        .valentine-question button:hover {
+            background: #e91e63;
+        }
+        .love-message {
+            display: none;
+            font-size: 3em;
+            color: #e91e63;
+            margin-top: 20px;
+        }
+        .teddy {
+            font-size: 5em;
+            margin-top: 20px;
+        }
+        .error-message {
+            display: none;
+            font-size: 2em;
+            color: #ff0000;
+            margin-top: 20px;
+        }
+        .footer {
+            margin-top: 40px;
+            font-size: 1em;
+            animation: fadeIn 2.5s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); }
+            100% { transform: translateY(-100px) rotate(360deg); }
+        }
+        @keyframes popIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        @media (max-width: 600px) {
+            h1 { font-size: 2em; }
+            .letter { font-size: 1em; }
+            .quotes { font-size: 1.2em; }
+            .love-message { font-size: 2em; }
+            .teddy { font-size: 3em; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hearts">
+        <div class="heart">❤️</div>
+        <div class="heart">💖</div>
+        <div class="heart">🌸</div>
+        <div class="heart">❤️</div>
+        <div class="heart">💖</div>
+    </div>
+    <div class="container">
+        <h1>Happy Valentine's Day, Anwesha! 💕</h1>
+        
+        <div class="section letter">
+            <h2>My Dearest Anwesha,</h2>
+            <p>As I sit here thinking about you on this special day, my heart overflows with love. From the moment we met, you've brought so much joy and warmth into my life—like a gentle sunrise that chases away the darkest nights. Your smile lights up my world, and your laughter is the sweetest melody I've ever heard.</p>
+            <p>I cherish every little thing about you: the way you wrinkle your nose when you're thinking, how you always know just what to say to make me feel better, and the endless kindness you show to everyone around you. You're my rock, my inspiration, and my greatest adventure. Being with you feels like coming home to a place filled with love and happiness.</p>
+            <p>On this Valentine's Day, I want you to know that my love for you grows stronger every day. You're not just my girlfriend—you're my best friend, my confidant, and the one I dream of spending forever with. Thank you for being you, for loving me back, and for making every moment we share magical.</p>
+            <p>With all my heart,<br>Your Soumyadeep</p>
+        </div>
+        
+        <div class="section">
+            <div class="quotes">
+                <div class="quote" id="quote1">"You are my sunshine, my only sunshine. You make me happy when skies are gray." 🌞💕</div>
+                <div class="quote" id="quote2">"Every moment with you is a treasure I hold dear to my heart." 💎❤️</div>
+                <div class="quote" id="quote3">"Your smile could light up the darkest of days, and your laugh is my favorite song." 😊🎶</div>
+                <div class="quote" id="quote4">"In your eyes, I found my home, my love, my everything." 🏡💖</div>
+                <div class="quote" id="quote5">"You are the reason I believe in love at first sight... and second, and third." 👀💘</div>
+            </div>
+            
+            <div class="valentine-question" id="valentine-q">
+                <p>Will you be my Valentine forever?</p>
+                <button onclick="valentineAnswer('yes')">Yes</button>
+                <button onclick="valentineAnswer('no')">No</button>
+            </div>
+            
+            <div class="love-message" id="love-msg">
+                <p>I LOVE YOU MY WIFEY</p>
+                <div class="teddy">🧸❤️</div>
+            </div>
+            
+            <div class="error-message" id="error-msg">
+                <p>INVALID ANSWER!! TRY AGAIN</p>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>Forever yours, with love and kisses. 🌹💋</p>
+            <p>Share this page by sending the file or hosting it online!</p>
+        </div>
+    </div>
+    
+    <script>
+        // Array of quotes
+        const quotes = ['quote1', 'quote2', 'quote3', 'quote4', 'quote5'];
+        let currentQuoteIndex = 0;
+        
+        // Function to show quotes one by one
+        function showNextQuote() {
+            if (currentQuoteIndex < quotes.length) {
+                document.getElementById(quotes[currentQuoteIndex]).style.display = 'block';
+                currentQuoteIndex++;
+                setTimeout(showNextQuote, 2000); // Show next quote after 2 seconds
+            } else {
+                // After all quotes, show the Valentine question
+                document.getElementById('valentine-q').style.display = 'block';
+            }
+        }
+        
+        // Start showing quotes when page loads
+        window.onload = function() {
+            showNextQuote();
+        };
+        
+        function valentineAnswer(response) {
+            if (response === 'yes') {
+                document.getElementById('valentine-q').style.display = 'none';
+                document.getElementById('error-msg').style.display = 'none';
+                document.getElementById('love-msg').style.display = 'block';
+            } else {
+                document.getElementById('error-msg').style.display = 'block';
+                // Keep the question visible, so she can try again
+            }
+        }
+    </script>
+</body>
+</html>
